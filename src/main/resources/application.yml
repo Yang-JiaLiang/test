@@ -1,0 +1,8 @@
+server:
+  port: 83
+
+# 日志配置
+logging:
+  level:
+    com.itheima.test.ApiTest: DEBUG  # 设置ApiUtils类的日志级别为DEBUG
+    root: INFO  # 根日志级别保持INFO
